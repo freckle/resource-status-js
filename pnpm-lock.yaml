@@ -196,8 +196,8 @@ importers:
         specifier: ^1.3.9
         version: 1.3.9(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       '@freckle/prettier-config':
-        specifier: ^1.3.8
-        version: 1.3.8(prettier@3.10.2)
+        specifier: ^1.3.9
+        version: 1.3.9(prettier@3.10.2)
       '@freckle/tsconfig':
         specifier: ^1.3.8
         version: 1.3.8(typescript@6.0.3)
@@ -308,10 +308,10 @@ packages:
   '@freckle/maybe@3.0.0':
     resolution: {integrity: sha512-Fbur69nzwdHxz6PvwXrD3wurBnJa2/YcE4La8kDJ8IGsbCKdgWBk6i/6d3VbS8SCYJbkAjR+ghdN8BfN0lG0pg==}
 
-  '@freckle/prettier-config@1.3.8':
-    resolution: {integrity: sha512-GHndYgM6l8ofbUU6R/ZxtRD3NlfgA96cKj3JxlC0RDRLBuPRH0FlEfUBYnq1njsAfO18Zly3Nsra6Ghx+YpqTw==}
+  '@freckle/prettier-config@1.3.9':
+    resolution: {integrity: sha512-qssPURg7KnmmJJm7KuS5b0Jpyl55aXFKKOYaoZM1rIYh/CPNzUR/g3xfN/iaLCKduRtMSte3ZDTl8u8lAoOu0g==}
     peerDependencies:
-      prettier: '>= 3.10.1'
+      prettier: '>= 3.10.2'
 
   '@freckle/tsconfig@1.3.8':
     resolution: {integrity: sha512-+L1KS5IppWIDCTUxbaULodj4Vi09hYaTn1ZsD9eAdwRKn9e1d+iD+FIbA1lD4oEYLbkqUfFmt8MEBxDDZf6rGA==}
@@ -1497,7 +1497,7 @@ snapshots:
 
   '@freckle/maybe@3.0.0': {}
 
-  '@freckle/prettier-config@1.3.8(prettier@3.10.2)':
+  '@freckle/prettier-config@1.3.9(prettier@3.10.2)':
     dependencies:
       prettier: 3.10.2
 
